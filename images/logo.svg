@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 44" role="img" aria-labelledby="title">
+  <title id="title">ChaloChale logo</title>
+  <circle cx="21" cy="22" r="18" fill="#ffffff"/>
+  <path d="M35 20c-7-1-12-4-19-10l-3 3 10 9-10 3-5-4-3 2 6 8 6-1 10-3 10 1 1-3-3-5z" fill="#0f4c75"/>
+  <text x="48" y="29" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700">ChaloChale</text>
+</svg>

@@ -1,0 +1,8 @@
+.destination-card a {
+  background-color: #1b6ca8;
+  color: white;
+}
+.destination-card a:hover {
+  background-color: #0d3c59;
+  color: white;
+}

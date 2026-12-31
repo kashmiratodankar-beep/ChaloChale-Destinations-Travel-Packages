@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" role="img" aria-labelledby="title">
+  <title id="title">User profile</title>
+  <circle cx="8" cy="8" r="7" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="8" cy="6" r="2.2" fill="#ffffff"/>
+  <path d="M3.5 13c.4-2.1 2-3.2 4.5-3.2s4.1 1.1 4.5 3.2z" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Packages - ChaloChale</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css"
+      integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/packages.css" />
+  </head>
+  <body>
+    <main>
+      <!-- Navbar -->
+      <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+        <a class="navbar-brand" href="./main.html"
+          ><img src="./images/logo.svg" alt="ChaloChale"
+        /></a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-toggle="collapse"
+          data-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav mr-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="./main.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./destination.html">Destinations</a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="./packages.html"
+                >Packages <span class="sr-only">(current)</span></a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+        <ul class="navbar-nav ml-auto profile-nav">
+          <li class="nav-item">
+            <a
+              class="nav-link profile-link"
+              href="./login.html"
+              aria-label="Open login page"
+              title="Login"
+            >
+              <img
+                src="./images/profile-icon.svg"
+                width="24"
+                height="24"
+                alt=""
+              />
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <section class="packages-page">
+        <div class="container">
+          <header class="packages-header">
+            <p class="packages-eyebrow">Curated journeys</p>
+            <h1>Find your perfect getaway</h1>
+            <p>
+              Thoughtfully planned packages with stays, transport, and local
+              experiences included.
+            </p>
+          </header>
+
+          <div class="row package-grid">
+            <article
+              class="col-lg-4 col-md-6 package-item"
+              data-category="beach"
+              data-search="goa beach nightlife coastal india"
+            >
+              <div class="package-card">
+                <div class="package-image-wrap">
+                  <img
+                    src="./images/goa-beach-main.jpg"
+                    alt="Palm-lined beach in Goa"
+                    class="package-image"
+                  />
+                  <span class="package-badge">Best seller</span>
+                </div>
+                <div class="package-content">
+                  <div class="package-meta">
+                    <span>5 days / 4 nights</span><span>Goa</span>
+                  </div>
+                  <h2>Goa Beach Escape</h2>
+                  <p>
+                    Unwind on sun-soaked beaches, explore old quarters, and
+                    enjoy vibrant evenings by the coast.
+                  </p>
+                  <ul class="package-includes">
+                    <li>4-star stay</li>
+                    <li>Breakfast</li>
+                    <li>Local transfers</li>
+                  </ul>
+                  <div class="package-footer">
+                    <div>
+                      <small>Starting from</small><strong>₹18,499</strong
+                      ><span> / person</span>
+                    </div>
+                    <a
+                      href="./trip-details.html?destination=goa"
+                      class="btn package-button"
+                      >View trip</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="col-lg-4 col-md-6 package-item"
+              data-category="mountain"
+              data-search="manali mountain himalaya snow adventure india"
+            >
+              <div class="package-card">
+                <div class="package-image-wrap">
+                  <img
+                    src="./images/manali.jpg"
+                    alt="Mountain landscape near Manali"
+                    class="package-image"
+                  />
+                  <span class="package-badge package-badge-blue"
+                    >Adventure</span
+                  >
+                </div>
+                <div class="package-content">
+                  <div class="package-meta">
+                    <span>6 days / 5 nights</span><span>Manali</span>
+                  </div>
+                  <h2>Manali Mountain Trail</h2>
+                  <p>
+                    A refreshing Himalayan journey through valleys, alpine
+                    villages, and panoramic mountain roads.
+                  </p>
+                  <ul class="package-includes">
+                    <li>Mountain stay</li>
+                    <li>Daily breakfast</li>
+                    <li>Sightseeing</li>
+                  </ul>
+                  <div class="package-footer">
+                    <div>
+                      <small>Starting from</small><strong>₹21,999</strong
+                      ><span> / person</span>
+                    </div>
+                    <a
+                      href="./trip-details.html?destination=manali"
+                      class="btn package-button"
+                      >View trip</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="col-lg-4 col-md-6 package-item"
+              data-category="culture"
+              data-search="varanasi culture spiritual ganges india heritage"
+            >
+              <div class="package-card">
+                <div class="package-image-wrap">
+                  <img
+                    src="./images/varanasi-ghats.jpg"
+                    alt="Historic ghats along the Ganges in Varanasi"
+                    class="package-image"
+                  />
+                </div>
+                <div class="package-content">
+                  <div class="package-meta">
+                    <span>4 days / 3 nights</span><span>Varanasi</span>
+                  </div>
+                  <h2>Soulful Varanasi</h2>
+                  <p>
+                    Discover ancient lanes, sacred ghats, evening aarti, and the
+                    timeless culture of the Ganges.
+                  </p>
+                  <ul class="package-includes">
+                    <li>Heritage hotel</li>
+                    <li>Daily breakfast</li>
+                    <li>Guided tour</li>
+                  </ul>
+                  <div class="package-footer">
+                    <div>
+                      <small>Starting from</small><strong>₹14,750</strong
+                      ><span> / person</span>
+                    </div>
+                    <a
+                      href="./trip-details.html?destination=varanasi"
+                      class="btn package-button"
+                      >View trip</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="col-lg-4 col-md-6 package-item"
+              data-category="culture"
+              data-search="singapore city gardens marina family international"
+            >
+              <div class="package-card">
+                <div class="package-image-wrap">
+                  <img
+                    src="./images/singapore.jpg"
+                    alt="Singapore skyline at sunset"
+                    class="package-image"
+                  />
+                  <span class="package-badge">International</span>
+                </div>
+                <div class="package-content">
+                  <div class="package-meta">
+                    <span>5 days / 4 nights</span><span>Singapore</span>
+                  </div>
+                  <h2>Singapore City Discovery</h2>
+                  <p>
+                    Explore futuristic gardens, waterfront districts, lively
+                    neighborhoods, and world-class attractions.
+                  </p>
+                  <ul class="package-includes">
+                    <li>Central hotel</li>
+                    <li>Daily breakfast</li>
+                    <li>City tour</li>
+                  </ul>
+                  <div class="package-footer">
+                    <div>
+                      <small>Starting from</small><strong>₹58,999</strong
+                      ><span> / person</span>
+                    </div>
+                    <a
+                      href="./trip-details.html?destination=singapore"
+                      class="btn package-button"
+                      >View trip</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="col-lg-4 col-md-6 package-item"
+              data-category="mountain"
+              data-search="kashmir mountain valley paradise dal lake india snow"
+            >
+              <div class="package-card">
+                <div class="package-image-wrap">
+                  <img
+                    src="./images/kashmir.jpg"
+                    alt="Valley and mountains in Kashmir"
+                    class="package-image"
+                  />
+                </div>
+                <div class="package-content">
+                  <div class="package-meta">
+                    <span>7 days / 6 nights</span><span>Kashmir</span>
+                  </div>
+                  <h2>Kashmir Valley Retreat</h2>
+                  <p>
+                    Experience serene lakes, flower-filled valleys, charming
+                    gardens, and majestic mountain scenery.
+                  </p>
+                  <ul class="package-includes">
+                    <li>Scenic hotels</li>
+                    <li>Daily breakfast</li>
+                    <li>Shikara ride</li>
+                  </ul>
+                  <div class="package-footer">
+                    <div>
+                      <small>Starting from</small><strong>₹32,499</strong
+                      ><span> / person</span>
+                    </div>
+                    <a
+                      href="./trip-details.html?destination=kashmir"
+                      class="btn package-button"
+                      >View trip</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="col-lg-4 col-md-6 package-item"
+              data-category="culture"
+              data-search="rajasthan culture palace desert jaipur india heritage"
+            >
+              <div class="package-card">
+                <div class="package-image-wrap">
+                  <img
+                    src="./images/jaipur.jpg"
+                    alt="Hawa Mahal in Jaipur, Rajasthan"
+                    class="package-image"
+                  />
+                  <span class="package-badge package-badge-blue">Popular</span>
+                </div>
+                <div class="package-content">
+                  <div class="package-meta">
+                    <span>6 days / 5 nights</span><span>Rajasthan</span>
+                  </div>
+                  <h2>Royal Rajasthan</h2>
+                  <p>
+                    Journey through royal palaces, colorful bazaars, desert
+                    landscapes, and rich local traditions.
+                  </p>
+                  <ul class="package-includes">
+                    <li>Heritage stays</li>
+                    <li>Daily breakfast</li>
+                    <li>Desert camp</li>
+                  </ul>
+                  <div class="package-footer">
+                    <div>
+                      <small>Starting from</small><strong>₹27,999</strong
+                      ><span> / person</span>
+                    </div>
+                    <a
+                      href="./trip-details.html?destination=rajasthan"
+                      class="btn package-button"
+                      >View trip</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 ChaloChale. All rights reserved.</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

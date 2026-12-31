@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Goa Beach Escape - ChaloChale</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/trip-details.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+      <a class="navbar-brand" href="./main.html"
+        ><img src="./images/logo.svg" alt="ChaloChale"
+      /></a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-toggle="collapse"
+        data-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="./main.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./destination.html">Destinations</a>
+          </li>
+          <li class="nav-item active">
+            <a class="nav-link" href="./packages.html">Packages</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+      <ul class="navbar-nav ml-auto profile-nav">
+        <li class="nav-item">
+          <a
+            class="nav-link profile-link"
+            href="./login.html"
+            aria-label="Open login page"
+            title="Login"
+          >
+            <img
+              src="./images/profile-icon.svg"
+              width="24"
+              height="24"
+              alt=""
+            />
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <main class="trip-details-page">
+      <div class="container" id="tripContent">
+        <header class="trip-header">
+          <p class="trip-eyebrow" id="tripMeta"></p>
+          <h1 id="tripTitle"></h1>
+          <p id="tripSummary"></p>
+        </header>
+
+        <section
+          class="trip-gallery"
+          id="tripGallery"
+          aria-label="Trip photos"
+        ></section>
+        <p class="trip-photo-credit" id="tripPhotoCredit" hidden></p>
+
+        <section class="trip-section">
+          <h2>Itinerary</h2>
+          <ol id="tripItinerary" class="trip-itinerary"></ol>
+        </section>
+
+        <section class="trip-section">
+          <h2>Transport</h2>
+          <details class="transport-toggle">
+            <summary>Choose a transport option</summary>
+            <div class="transport-options" id="transportOptions"></div>
+            <p class="transport-note" id="transportNote"></p>
+          </details>
+        </section>
+
+        <section class="trip-section package-cost">
+          <h2>Package Cost</h2>
+          <p class="package-price">
+            <span id="packagePrice"></span> <span>per person</span>
+          </p>
+          <p id="packageInclusions"></p>
+          <a href="./booking.html" class="btn btn-primary">Book this package</a>
+        </section>
+      </div>
+      <div class="container" id="tripNotFound" hidden>
+        <div class="trip-section">
+          <h1>Package not found</h1>
+          <p>Please choose a package from the destinations or packages page.</p>
+          <a href="./packages.html" class="btn btn-primary">Browse packages</a>
+        </div>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/trip-details.js"></script>
+  </body>
+</html>
